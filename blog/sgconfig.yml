@@ -1,0 +1,6 @@
+ruleDirs:
+- E:\Work\Coding Shenaningans\React\blog\rules
+testConfigs:
+- testDir: E:\Work\Coding Shenaningans\React\blog\rule-tests
+utilDirs:
+- E:\Work\Coding Shenaningans\React\blog\utils
