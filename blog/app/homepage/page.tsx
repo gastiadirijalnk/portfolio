@@ -1,3 +1,4 @@
+import Projects from "app/projects/page";
 import Link from "next/link";
 export default function HomePage() {
   return (
@@ -9,10 +10,14 @@ export default function HomePage() {
       </div>
       <p className="mb-4">
         {`Computer science graduate, self-taught musician, and not yet to be paid  voice actor. Mainly based in Indonesia, though aspire to work abroad. More about it `}
-        <Link href="/about/AboutPage" className="text-red-400 hover:underline">
+        <Link href="/about" className="text-red-400 hover:underline">
           here
         </Link>
       </p>
+
+      <h1 className="mt-4 mb-8 text-2xl font-semibold tracking-tighter self-center ">
+        <Projects />
+      </h1>
     </section>
   );
 }
