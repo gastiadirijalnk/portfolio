@@ -40,7 +40,7 @@ export default function About() {
         I'm mainly available everywhere (except for when I'm asleep)
       </div>
       {socialMediaHandle.map((item) => (
-        <ul className="list-disc pl-5">
+        <ul className="list-disc pl-5" key={item.title}>
           <li
             className="m-2  hover:underline hover:text-red-500  "
             key={item.href}
