@@ -7,14 +7,18 @@ interface ProjectCardProps {
 export default function ProjectCard({ project }: ProjectCardProps) {
   return (
     <div>
-      <ul className="list-disc" key={project.id}>
-        <Link className="font-bold hover:underline hover:text-red-500" href={project.liveURL}>
+      <ul className="list-disc " key={project.id}>
+        <Link
+          className="font-bold underline hover:underline hover:text-red-500"
+          href={project.liveURL}
+        >
           {project.title}
         </Link>
+        <div className="header-row">{project.tags}</div>
         <p className="text-sm text-gray-500 italic">{project.duration}</p>
         <ul className="m-4">
           {project.description}
-          <p className="flex-auto bg-gray-600 rounded-md">
+          <p className="flex-auto bg-gray-600 rounded-md mx-auto">
             {project.imgURL.map((src, index) => (
               <Image
               alt={project.title || "Sorry can't find it right now"}

@@ -1,6 +1,7 @@
 import Projects from "app/projects/page";
 import Link from "next/link";
 import ThemeToggleButton from "app/components/themetoggle";
+import ProjectList from "app/components/projectlist";
 export default function HomePage() {
   return (
     <section>
@@ -17,9 +18,14 @@ export default function HomePage() {
         </Link>
       </p>
 
-      <h1 className="mt-4 mb-4 text-2xl font-semibold tracking-tighter self-center ">
-      </h1>
-      <Projects />
+      <ProjectList />
+      {/*<Projects />*/}
+      <p className="mb-4">
+        More projects can be found {``}
+        <Link href="/projects" className=" hover:underline hover:text-red-500">
+          here
+        </Link>
+      </p>
     </section>
   );
 }

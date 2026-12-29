@@ -1,4 +1,5 @@
 import ProjectList from "app/components/projectlist";
+import SpotifyArtistEmbed from "app/components/spotify";
 export default function Projects() {
   return (
     <section>
@@ -11,11 +12,10 @@ export default function Projects() {
         I have also started to dabble in game development, and song writing.
       </p>
       <ProjectList />
-
-      {/*{projects.map((project) => (
-        <ProjectCard key={project.id} project={project} />
-      ))}*/}
-
+      <p className="font-bold mt-8 mb-4">hiraeth</p>
+      <div className="gap-10 self-center">
+        <SpotifyArtistEmbed height={352} />
+      </div>
     </section>
   );
 }
