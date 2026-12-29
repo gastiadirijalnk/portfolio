@@ -1,44 +1,9 @@
 import Projects from "app/projects/page";
+import { cv } from "app/data/cv";
+import ProjectCard from "app/components/projectcard";
+import ProjectList from "app/components/projectlist";
 
 export default function CV() {
-  const workExp = [
-    {
-      id: "1",
-      title: "PT. Icon+ - Fullstack Web Developer",
-      duration: "Jul 2025 - Dec 2025",
-      description: [
-        "Developed a web-based TOPSIS Decision Support System application for interal work evaluation.",
-        "Built a real time data dashboard using Vue and Flask, reducing report generation time by 40% for internal teams.",
-        "Collaborated with relevant departments to understand the technical evaluation criteria within the PLN Icon environment",
-        "Created a structured test scenarios, dummy data, and user acceptance test flows to ensure alignment with user requirements",
-      ]
-    },
-    {
-      id: "2",
-      title: "PT. Yawi Raya Bina Mandiri - Admin Assistant",
-      duration: "Jul 2021 - Sep 2021",
-      description: [
-        "Helped launched a contactless attendance system using NFC cards. The backend and cloud storage was built and managed using Firebare Firestore",
-        "Contributed to the management of three key departments (Security, Human Resources, and Adminstration) which increased work load efficiency for the respective departments by 23%",
-      ]
-    },
-  ];
-
-  const education = [
-    {
-      id: "1",
-      title: "Politeknik Negeri Malang - Informatics Engineering",
-      duration: "Aug 2022 - Oct 2026",
-      score: "Cumulative GPA: 3.49 / 4.0",
-    },
-
-    {
-      id: "2",
-      title: "SMK Telkom Malang - Computer and Network Engineering",
-      duration: "Jun 2019 - Jun 2022",
-      score: "Cumulative GPA: 80,70 / 100",
-    },
-  ]
 
   return (
     <section>
@@ -52,42 +17,26 @@ export default function CV() {
       </div>
       <p className="mb-8">{`Graduate from State Polytechnic of Malang, majored in Informatics Engineering. I strive to exceed expectations by solving complex problems creatively, collaboratively and technicality. With strong communication skills, I aim to bring a unique perspective to the tasks at hand. I am enthusiastic about eploring new fields and making a meaningful impact.`}</p>
 
-      <h1 className="mt-4 mb-8 text-2xl font-semibold tracking-tighter self-center">
-        Work/Internship Experiences
-      </h1>
-
-      {workExp.map((item) => (
-        <div className="mt-8 font-bold "
-          key={item.id}
-        >
-          {item.title}
-          <ul className=" text-gray-400 italic font-normal ">
-            {item.duration}
-          </ul>
-          <ul className="font-normal list-disc pl-5 ">
-            {item.description.map((point, index) => (
+      <h1 className="mt-4 mb-8 text-2xl font-bold">Work Experience</h1>
+      {cv.workExp.map((work) => (
+        <div className="mt-6" key={work.id}>
+          <h3 className="font-bold">{work.title}</h3>
+          <p className="text-sm text-gray-500 italic">{work.duration}</p>
+          <ul className="list-disc ml-5 mt-2 space-y-1">
+            {work.description.map((point, index) => (
               <li key={index}>{point}</li>
             ))}
           </ul>
         </div>
       ))}
-      <Projects />
-
-      <h1 className="mt-4 mb-8 text-2xl font-semibold tracking-tighter self-center">
-        Education
-      </h1>
-
-      {education.map((item) => (
-        <div className="mt-8 font-bold"
-          key={item.id}
-        >
-          {item.title}
-          <ul className=" text-gray-400 italic font-normal ">
-            {item.duration}
-          </ul>
-          <ul className="font-normal list-disc pl-5 ">
-            <li>{item.score}</li>
-          </ul>
+      <h1 className="mt-4 mb-8 text-2xl font-bold">Projects </h1>
+      <ProjectList />
+      <h1 className="mt-4 mb-8 text-2xl font-bold">Education </h1>
+      {cv.education.map((edu) => (
+        <div className="mt-6" key={edu.id}>
+          <h3 className="font-bold">{edu.title}</h3>
+          <p className="text-sm text-gray-500 italic">{edu.duration}</p>
+          <p className="mt-1">{edu.score}</p>
         </div>
       ))}
     </section>

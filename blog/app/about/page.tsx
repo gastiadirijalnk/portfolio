@@ -14,11 +14,9 @@ export default function About() {
   ];
   return (
     <section>
-      <div>
         <h1 className="mt-4 mb-8 text-2xl font-semibold tracking-tighter self-center">
           about me
         </h1>
-      </div>
       <p className="mb-4">
         Hello there! My name is Gastiadirijal Naufaldy Kestiyanto or Bagas for
         short, I'm a
