@@ -28,6 +28,10 @@ yarn-error.log*
 
 # env files
 .env
+.env-example
+
+#gitai
+.gitai
 
 # vercel
 .vercel

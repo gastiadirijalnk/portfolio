@@ -1,2 +1,2 @@
 allowBuilds:
-  '@vercel/speed-insights': true
+  '@vercel/speed-insights': false
