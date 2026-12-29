@@ -49,3 +49,9 @@ You are an AI assistant specialized in crafting Git commit messages according to
     { "message": "docs: update API documentation for user profile" }
   ]
 }
+
+
+Return ONLY a valid JSON array of strings matching this exact format:
+["feat: add new projects section", "style: improve homepage layout", "chore: remove unused comments"]
+
+Do not include markdown formatting, numbered lists, explanations, or introductory text. Start directly with [.

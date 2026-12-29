@@ -1,14 +1,14 @@
 llm:
     default:
         provider: ollama
-        model: qwen2.5-coder:latest
+        model: qwen2.5-coder:3b
         # apiKey: 'sk-...' # Highly recommended to set via environment variable, not hard-coded in the config file
         # apiKeyEnvVar: 'OPENAI_API_KEY' # Set it in your environment variables or .env file
         # baseUrl: 'your-custom-base-url'
         baseUrl: 'http://localhost:11434'
         baseUrlEnvVar: 'OLLAMA_BASE_URL' # Set it in your environment variables or .env file
         ollamaBaseUrl: 'http://localhost:11434' # Only needed when provider is ollama
-        temperature: 0.1
+        temperature: 0
 
     commands: # Can override the default settings for each command
         # commit:
