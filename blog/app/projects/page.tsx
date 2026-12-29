@@ -8,8 +8,9 @@ export default function Projects() {
         </h1>
       <p className="mb-4">
         I have made various projects, notably the most relevant to the job
-        market are the software/web development projects in university, although
-        I have also started to dabble in game development, and song writing.
+        market are the software/web development projects, although I have also
+        been doing song writing for almost 4 years now, and just started
+        dabbling in game development.
       </p>
       <ProjectList />
       <p className="font-bold mt-8 mb-4">hiraeth</p>
