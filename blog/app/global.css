@@ -26,7 +26,6 @@
     --sh-string: #0fa295;
   }
   html {
-    color-scheme: dark;
     font-size: 130%;
   }
 }
@@ -149,4 +148,14 @@ table {
 
 .title {
   text-wrap: balance;
+}
+
+.header-row {
+    margin-top: 16px;
+    margin-bottom: 36px;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem
+    ;
+
 }

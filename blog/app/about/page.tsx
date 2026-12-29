@@ -7,6 +7,10 @@ export default function About() {
     { title: "Youtube", href: "https://www.youtube.com/@definitelynotjin" },
     { title: "GitHub", href: "https://github.com/gastiadirijalnk" },
     { title: "LinkedIn", href: "https://www.linkedin.com/in/gastiadirijalnk/" },
+    {
+      title: "Spotify",
+      href: "https://open.spotify.com/artist/7t9ql7tzOArsdQaQUNDhce?si=fAwDUwIlTi-_LKK9Zqij8g",
+    },
   ];
   return (
     <section>
@@ -16,7 +20,8 @@ export default function About() {
         </h1>
       </div>
       <p className="mb-4">
-        Hello there! My name is Gastiadirijal Naufaldy Kestiyanto, I'm a
+        Hello there! My name is Gastiadirijal Naufaldy Kestiyanto or Bagas for
+        short, I'm a
         fullstack software/web developer from East Java, Indonesia. I studied
         Informatics Engineering at {``}
         <Link
