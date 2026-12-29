@@ -7,6 +7,12 @@ const navItems = {
   "/projects": {
     name: "projects",
   },
+  "/cv": {
+    name: "cv",
+  },
+  "/about": {
+    name: "about",
+  },
 }
 
 export function Navbar() {

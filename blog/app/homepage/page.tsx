@@ -4,7 +4,7 @@ export default function HomePage() {
   return (
     <section>
       <div>
-        <h1 className="mb-8 text-2xl font-semibold tracking-tighter self-center ">
+        <h1 className="mt-4 mb-8 text-2xl font-semibold tracking-tighter self-center ">
           gastiadirijal naufaldy kestiyanto
         </h1>
       </div>
@@ -15,9 +15,9 @@ export default function HomePage() {
         </Link>
       </p>
 
-      <h1 className="mt-4 mb-8 text-2xl font-semibold tracking-tighter self-center ">
-        <Projects />
+      <h1 className="mt-4 mb-4 text-2xl font-semibold tracking-tighter self-center ">
       </h1>
+      <Projects />
     </section>
   );
 }

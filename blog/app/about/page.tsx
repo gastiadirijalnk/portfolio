@@ -11,7 +11,7 @@ export default function About() {
   return (
     <section>
       <div>
-        <h1 className="mb-8 text-2xl font-semibold tracking-tighter self-center">
+        <h1 className="mt-4 mb-8 text-2xl font-semibold tracking-tighter self-center">
           about me
         </h1>
       </div>
@@ -41,7 +41,10 @@ export default function About() {
       </div>
       {socialMediaHandle.map((item) => (
         <ul className="list-disc pl-5">
-          <li className="m-2 " key={item.href}>
+          <li
+            className="m-2  hover:underline hover:text-red-500  "
+            key={item.href}
+          >
             <Link href={item.href}>{item.title}</Link>
           </li>
         </ul>
