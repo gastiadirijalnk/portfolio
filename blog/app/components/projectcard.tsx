@@ -9,7 +9,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
   return (
     <div>
       <ul className="list-disc" key={project.id}>
-        <div>
+        <div className="">
         <Link
             className="font-bold underline hover:underline hover:text-red-500"
           href={project.liveURL}
@@ -19,7 +19,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="inline-flex items-center gap-1 rounded-full "
+              className="inline-flex items-center gap-1 rounded-full bg-red-500"
             >
               <Brackets className="h-3 w-3" />
               {tag}
