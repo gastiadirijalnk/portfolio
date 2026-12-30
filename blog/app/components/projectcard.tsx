@@ -34,8 +34,8 @@ export default function ProjectCard({ project }: ProjectCardProps) {
               <Image
               alt={project.title || "Sorry can't find it right now"}
               key={index}
-              className="flex flex-row gap-4 rounded-md mt-2"
-              src={src}
+                className="flex flex-row gap-2 rounded-md m-2"
+                src={src ?? "/assets/floppa.png"}
               width={250}
               height={250}
               />

@@ -1,15 +1,9 @@
 interface SpotifyArtistEmbedProps {
-  artistId?: string;
-  height?: number;
   width?: number | string;
-  theme?: "0" | "1";
 }
 
 export default function SpotifyArtistEmbed({
-  artistId = "7t9ql7tzOArsdQaQUNDhce",
-  height = 352,
   width = "95%",
-  theme = "0",
 }: SpotifyArtistEmbedProps) {
   return (
     <div

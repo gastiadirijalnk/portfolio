@@ -25,4 +25,15 @@ export const projects: Project[] = [
     imgURL: ["/assets/eyes.png", "/assets/floppa.png"],
     liveURL: "https://github.com/gastiadirijalnk/PBL_CMLabs",
   },
+  {
+    id: "3",
+    alt: "hiraeth1",
+    duration: "Jun? 2022 - Present",
+    title: "hiraeth",
+    tags: ["Song Writing", "Audio Production"],
+    description: "RAWRAWRAW",
+    imgURL: ["/assets/eyes.png", "/assets/floppa.png"],
+    liveURL: "7t9ql7tzOArsdQaQUNDhce",
+    artistId: "7t9ql7tzOArsdQaQUNDhce",
+  }
 ]

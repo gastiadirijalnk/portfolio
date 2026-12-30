@@ -3,8 +3,11 @@ export default interface Project {
   title: string;
   description: string;
   duration: string;
-  imgURL: string[];
+  imgURL: string | string[];
   tags: string[];
-  liveURL: string;
+  liveURL?: string;
   alt: string | undefined;
+  artistId?: string
 }
+
+export type ProjectTags = Project["tags"]
