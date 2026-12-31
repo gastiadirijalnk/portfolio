@@ -10,18 +10,18 @@ export default function ThemeToggleButton() {
     <button
       type="button"
       onClick={() => setIsToggled((prev) => !prev)}
-      className="rounded-md flex items-center text-white border-s-slate-200 "
+      className="rounded-md flex items-center mt-2"
     >
       {isToggled ? (
         <Moon
           onClick={() => setTheme("dark")}
-          className="hover:text-red-500"
+          className="hover:text-[#F6EBCE] text-slate-800"
           size={30}
         />
       ) : (
         <Sun
           onClick={() => setTheme("light")}
-          className="hover:text-red-500"
+          className="hover:text-[#2B3A3D]"
           size={30}
         />
       )}

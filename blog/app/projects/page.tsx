@@ -4,7 +4,7 @@ export default function Projects() {
   return (
     <section>
       <h1 className="mt-4 mb-8 text-2xl font-bold tracking-tighter self-center">
-      Projects
+        projects
         </h1>
       <p className="mb-4">
         I have made various projects, notably the most relevant to the job
@@ -13,10 +13,10 @@ export default function Projects() {
         dabbling in game development.
       </p>
       <ProjectList />
-      <p className="font-bold mt-8 mb-4">hiraeth</p>
-      <div className="gap-10 self-center">
+      {/*<p className="font-bold mt-8 mb-4">hiraeth</p>*/}
+      {/*<div className="gap-10 self-center">*/}
         <SpotifyArtistEmbed height={352} />
-      </div>
+      {/*</div>*/}
     </section>
   );
 }

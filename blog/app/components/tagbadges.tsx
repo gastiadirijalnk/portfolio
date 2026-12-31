@@ -1,4 +1,6 @@
 // import {} from "app/types/project";
+//
+import Project from "app/types/project";
 import { projects } from "app/data/projects";
 interface ProjectTagsProps {
   projectTags: ProjectTags;

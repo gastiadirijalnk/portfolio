@@ -14,7 +14,7 @@ export default function About() {
   ];
   return (
     <section>
-        <h1 className="mt-4 mb-8 text-2xl font-semibold tracking-tighter self-center">
+      <h1 className="mt-4 mb-8 text-2xl font-bold tracking-tighter self-center">
           about me
         </h1>
       <p className="mb-4">
@@ -22,15 +22,13 @@ export default function About() {
         short, I'm a
         fullstack software/web developer from East Java, Indonesia. I studied
         Informatics Engineering at {``}
-        <Link
-          className="underline hover:underline hover:text-red-500"
+        <Link className="underline"
           href={"https://www.polinema.ac.id/"}
         >
           Politeknik Negeri Malang.
         </Link>
         {``} So here we go again fawrawraw. You can also read my {``}
-        <Link
-          className="underline hover:underline hover:text-red-500"
+        <Link className="underline"
           href={"/cv"}
         >
           CV.
@@ -45,7 +43,7 @@ export default function About() {
       {socialMediaHandle.map((item) => (
         <ul className="list-disc pl-5" key={item.title}>
           <li
-            className="m-2  hover:underline hover:text-red-500  "
+            className="m-2 hover:text-(var(--link-underline)) "
             key={item.href}
           >
             <Link href={item.href}>{item.title}</Link>

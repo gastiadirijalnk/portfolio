@@ -33,7 +33,8 @@ export const projects: Project[] = [
     tags: ["Song Writing", "Audio Production"],
     description: "RAWRAWRAW",
     imgURL: ["/assets/eyes.png", "/assets/floppa.png"],
-    liveURL: "7t9ql7tzOArsdQaQUNDhce",
+    liveURL:
+      "https://open.spotify.com/artist/7t9ql7tzOArsdQaQUNDhce?si=gW39BQsQRkeajWj3wurYFg",
     artistId: "7t9ql7tzOArsdQaQUNDhce",
   }
 ]

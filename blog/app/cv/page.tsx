@@ -9,7 +9,7 @@ export default function CV() {
     <section>
       <div>
         <h1 className="mt-4 mb-4 text-2xl font-semibold tracking-tighter self-center">
-          CV
+          cv
         </h1>
         <p className="mb-8 whitespace-pre-line">{`
           Gastiadirijal N.K. \nEast Java, Indonesia
@@ -21,7 +21,7 @@ export default function CV() {
       {cv.workExp.map((work) => (
         <div className="mt-6" key={work.id}>
           <h3 className="font-bold">{work.title}</h3>
-          <p className="text-sm text-gray-500 italic">{work.duration}</p>
+          <p className="text-sm  italic">{work.duration}</p>
           <ul className="list-disc ml-5 mt-2 space-y-1">
             {work.description.map((point, index) => (
               <li key={index}>{point}</li>
@@ -35,7 +35,7 @@ export default function CV() {
       {cv.education.map((edu) => (
         <div className="mt-6" key={edu.id}>
           <h3 className="font-bold">{edu.title}</h3>
-          <p className="text-sm text-gray-500 italic">{edu.duration}</p>
+          <p className="text-sm italic">{edu.duration}</p>
           <p className="mt-1">{edu.score}</p>
         </div>
       ))}

@@ -10,8 +10,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
     <div>
       <ul className="list-disc" key={project.id}>
         <div className="">
-        <Link
-            className="font-bold underline hover:underline hover:text-red-500"
+          <Link className="font-bold underline"
           href={project.liveURL}
         >
           {project.title}
@@ -19,17 +18,17 @@ export default function ProjectCard({ project }: ProjectCardProps) {
           {project.tags.map((tag) => (
             <span
               key={tag}
-              className="inline-flex items-center gap-1 rounded-full bg-red-500"
+              className="inline-flex items-center gap-2  rounded-full "
             >
-              <Brackets className="h-3 w-3" />
+              <Brackets className="h-3 w-3 " />
               {tag}
             </span>
           ))}
         </div>
-        <p className="text-sm text-gray-500 italic">{project.duration}</p>
+        <p className="text-sm italic">{project.duration}</p>
         <ul className="m-4 mb-8">
           {project.description}
-          <div className="flex flex-wrap flex-row bg-gray-600 rounded-md mx-auto">
+          <div className=" bg-gradient-to-br from-indigo-700 to-cyan-700 flex flex-wrap flex-row  shadow-xl backdrop-blur-md rounded-md mx-auto">
             {project.imgURL.map((src, index) => (
               <Image
               alt={project.title || "Sorry can't find it right now"}
