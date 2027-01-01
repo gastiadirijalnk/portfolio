@@ -8,9 +8,6 @@ importers:
 
   .:
     dependencies:
-      '@tailwindcss/postcss':
-        specifier: 4.0.0-alpha.13
-        version: 4.0.0-alpha.13(postcss@8.4.35)
       '@types/node':
         specifier: 20.11.17
         version: 20.11.17
@@ -53,6 +50,10 @@ importers:
       typescript:
         specifier: ^5
         version: 5.3.3
+    devDependencies:
+      '@tailwindcss/postcss':
+        specifier: 4.0.0-alpha.13
+        version: 4.0.0-alpha.13(postcss@8.4.35)
 
 packages:
 

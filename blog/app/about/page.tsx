@@ -18,19 +18,25 @@ export default function About() {
           about me
         </h1>
       <p className="mb-4">
-        Hello there! My name is Gastiadirijal Naufaldy Kestiyanto or Bagas for
-        short, I'm a
-        fullstack software/web developer from East Java, Indonesia. I studied
+        Hello! My name is Gastiadirijal or Bagas for short, I'm a fullstack
+        software/web developer based in East Java, Indonesia. I studied
         Informatics Engineering at {``}
         <Link className="underline"
           href={"https://www.polinema.ac.id/"}
         >
           Politeknik Negeri Malang.
         </Link>
-        {``} So here we go again fawrawraw. You can also read my {``}
-        <Link className="underline"
-          href={"/cv"}
-        >
+      </p>
+      <p className="mb-4">
+        {`
+        I'm actively looking for any job opportunities. Beyond any
+        career-building actvities, I also have been doing song writing for
+        almost 4 years recently started developing game projects.\n
+        `}
+      </p>
+      <p className="mb-4">
+        You can read my{" "}
+        <Link className="underline" href={"/cv"}>
           CV.
         </Link>
       </p>

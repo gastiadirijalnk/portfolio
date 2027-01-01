@@ -7,6 +7,11 @@
 }
 
 @layer base{
+    em,
+    i,
+    .italic{
+        @apply text-[bg-red-500]
+    }
     a{
         color: var(--link-foreground);
         text-decoration:underline;
@@ -23,7 +28,7 @@
 }
 
 :root,
-[data-theme=".dark"]
+[data-theme=""]
 {
     font-size: 145%;
 }
@@ -43,6 +48,10 @@
     --link-foreground: #F6EBCE;
      --link-underline: #E5B567;
      --link-underline-hover: #F6EBCE;
+}
+
+html:focus-within{
+    scroll-behavior: smooth;
 }
 
 html {

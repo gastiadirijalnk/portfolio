@@ -15,7 +15,13 @@ export default function CV() {
           Gastiadirijal N.K. \nEast Java, Indonesia
           `}</p>
       </div>
-      <p className="mb-8">{`Graduate from State Polytechnic of Malang, majored in Informatics Engineering. I strive to exceed expectations by solving complex problems creatively, collaboratively and technicality. With strong communication skills, I aim to bring a unique perspective to the tasks at hand. I am enthusiastic about eploring new fields and making a meaningful impact.`}</p>
+      <p className="mb-8">
+        Graduate from State Polytechnic of Malang, majored in Informatics
+        Engineering. I strive to exceed expectations by solving complex problems
+        creatively, collaboratively and technicality. With strong communication
+        skills, I aim to bring a unique perspective to the tasks at hand.
+        Enthusiastic about exploring new fields and making a meaningful impact.
+      </p>
 
       <h1 className="mt-4 mb-8 text-2xl font-bold">Work Experience</h1>
       {cv.workExp.map((work) => (

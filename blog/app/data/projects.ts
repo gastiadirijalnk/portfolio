@@ -28,7 +28,7 @@ export const projects: Project[] = [
   {
     id: "3",
     alt: "hiraeth1",
-    duration: "Jun? 2022 - Present",
+    duration: "Jun? 2022-Present",
     title: "hiraeth",
     tags: ["Song Writing", "Audio Production"],
     description: "RAWRAWRAW",

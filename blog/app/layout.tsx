@@ -52,9 +52,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={cx(
-        WorkSans.className,
-      )}
+      className={cx("scroll-smooth ", WorkSans.className)}
     >
       <body className="antialiased max-w-xl mx-4 mt-8 lg:mx-auto">
         <ThemeProvider
